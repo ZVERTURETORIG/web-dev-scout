@@ -1,0 +1,45 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-16T09:30:39.432675+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "50903238",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "hn_url": "https://news.ycombinator.com/item?id=50903238",
+      "author": "yonisto",
+      "points": 42,
+      "comments": 31,
+      "created_at": "2026-12-15T10:40:41+00:00",
+      "text_excerpt": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss.",
+      "matched_queries": [
+        "web development"
+      ],
+      "summary": "Автор описывает проблему с интервью соискателей на позицию разработчика в эпоху ИИ, так как традиционные методы тестирования (например, задания на 45 минут) больше не актуальны из-за возможностей автоматизации.",
+      "technologies": [],
+      "summary_method": "local_ollama"
+    },
+    {
+      "id": "50914988",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914988",
+      "author": "1sairajbalaji",
+      "points": 51,
+      "comments": 13,
+      "created_at": "2026-12-16T04:43:43+00:00",
+      "text_excerpt": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin",
+      "matched_queries": [
+        "browser"
+      ],
+      "summary": "Автор представляет проект Undertone — веб-приложение для зашифрованного обмена сообщениями между устройствами с помощью ультразвуковых волн, работающее полностью в браузере без дополнительного оборудования.",
+      "technologies": [
+        "near-ultrasonic waves"
+      ],
+      "summary_method": "local_ollama"
+    }
+  ]
+}
