@@ -1,0 +1,20 @@
+{
+  "ollama_url": "http://localhost:11434/api/chat",
+  "ollama_model": "qwen2.5-coder:1.5b",
+  "num_ctx": 4096,
+  "num_predict": 900,
+  "lookback_hours": 24,
+  "max_stories": 6,
+  "hits_per_query": 8,
+  "timeout_seconds": 45,
+  "queries": [
+    "web development",
+    "frontend",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "CSS",
+    "web framework",
+    "browser"
+  ]
+}
