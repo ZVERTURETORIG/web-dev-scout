@@ -189,29 +189,43 @@ class LocalQwenAnalystAgent:
             'в виде {"items":[{"id":"...","summary":"...","technologies":["..."]}]}. '
             + json.dumps(compact, ensure_ascii=False)
         )
-        answer = get_json(
-            str(self.config["ollama_url"]),
-            payload={
-                "model": str(self.config["ollama_model"]),
-                "messages": [{"role": "user", "content": prompt}],
-                "format": "json",
-                "stream": False,
-                "options": {
-                    "temperature": 0.2,
-                    "num_ctx": int(self.config["num_ctx"]),
-                    "num_predict": int(self.config["num_predict"]),
+        try:
+            answer = get_json(
+                str(self.config["ollama_url"]),
+                payload={
+                    "model": str(self.config["ollama_model"]),
+                    "messages": [{"role": "user", "content": prompt}],
+                    "format": "json",
+                    "think": False,
+                    "stream": False,
+                    "options": {
+                        "temperature": 0.2,
+                        "num_ctx": int(self.config["num_ctx"]),
+                        "num_predict": int(self.config["num_predict"]),
+                    },
                 },
-            },
-            timeout=int(self.config["timeout_seconds"]),
-        )
+                timeout=int(self.config["timeout_seconds"]),
+            )
+        except ScoutError as exc:
+            LOG.warning("Ollama не ответила: %s. Оставляю исходные заголовки.", exc)
+            return self._fallback(stories)
         message = answer.get("message", {})
         content = message.get("content", "") if isinstance(message, dict) else ""
         try:
             result = json.loads(content)
-        except (json.JSONDecodeError, TypeError) as exc:
-            raise ScoutError(
-                "Qwen вернул не JSON. Уменьши max_stories в config.json и попробуй снова."
-            ) from exc
+        except (json.JSONDecodeError, TypeError):
+            result = None
+            if isinstance(content, str):
+                first = content.find("{")
+                last = content.rfind("}")
+                if first >= 0 and last > first:
+                    try:
+                        result = json.loads(content[first : last + 1])
+                    except json.JSONDecodeError:
+                        result = None
+        if not isinstance(result, dict):
+            LOG.warning("Qwen вернул не JSON. Оставляю исходные заголовки.")
+            return self._fallback(stories)
 
         entries = result.get("items", []) if isinstance(result, dict) else []
         by_id = {
@@ -230,6 +244,17 @@ class LocalQwenAnalystAgent:
                 if isinstance(tags, list)
                 else []
             )
+            story["summary_method"] = "local_ollama"
+        return stories
+
+    @staticmethod
+    def _fallback(stories: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        for story in stories:
+            story["summary"] = (
+                story["text_excerpt"] or story["title"]
+            )
+            story["technologies"] = []
+            story["summary_method"] = "source_text_fallback"
         return stories
 
 
