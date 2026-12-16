@@ -1,0 +1,43 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-16T14:24:12.330599+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "50919111",
+      "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+      "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+      "hn_url": "https://news.ycombinator.com/item?id=50919111",
+      "author": "coding-maniac",
+      "points": 79,
+      "comments": 2,
+      "created_at": "2026-12-16T13:10:15+00:00",
+      "text_excerpt": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this run",
+      "matched_queries": [
+        "browser"
+      ],
+      "summary": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this run",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
+    },
+    {
+      "id": "50916764",
+      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "url": "https://television.wiki/",
+      "hn_url": "https://news.ycombinator.com/item?id=50916764",
+      "author": "albtaiuti",
+      "points": 15,
+      "comments": 13,
+      "created_at": "2026-12-16T08:57:42+00:00",
+      "text_excerpt": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it. We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button? So w",
+      "matched_queries": [
+        "React"
+      ],
+      "summary": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it. We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button? So w",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
+    }
+  ]
+}
