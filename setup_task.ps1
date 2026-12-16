@@ -46,6 +46,6 @@ $registrationOptions = @{
 }
 Register-ScheduledTask @registrationOptions | Out-Null
 
-Write-Host "Готово. WebDevScout запускается каждые три часа."
-Write-Host "Для работы задачи должны быть включены Windows и Ollama."
-Write-Host "Удалить задачу: Unregister-ScheduledTask -TaskName WebDevScout"
+Write-Host "Done. WebDevScout will run every three hours."
+Write-Host "Windows and Ollama must be running for the task."
+Write-Host "Remove it with: Unregister-ScheduledTask -TaskName WebDevScout"

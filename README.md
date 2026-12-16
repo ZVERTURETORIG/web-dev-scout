@@ -34,7 +34,7 @@
 
 Из папки проекта выполни:
 
-    .\setup_task.ps1
+    powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup_task.ps1
 
 Задача работает от твоего пользователя, пока ты вошёл в Windows. Компьютер должен быть включён, Ollama должна быть запущена, а GitHub-вход — настроен.
 
