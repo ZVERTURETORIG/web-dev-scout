@@ -1,43 +1,46 @@
 {
   "project": "Web Dev Scout",
-  "generated_at_utc": "2026-12-16T14:24:12.330599+00:00",
+  "generated_at_utc": "2026-12-19T09:31:13.960148+00:00",
   "source": "Hacker News Search API",
   "lookback_hours": 24,
   "count": 2,
   "stories": [
     {
-      "id": "50919111",
-      "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
-      "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-      "hn_url": "https://news.ycombinator.com/item?id=50919111",
-      "author": "coding-maniac",
-      "points": 79,
-      "comments": 2,
-      "created_at": "2026-12-16T13:10:15+00:00",
-      "text_excerpt": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this run",
+      "id": "50954339",
+      "title": "Formally Verified TypeScript",
+      "url": "https://www.tla-ts.com/blog",
+      "hn_url": "https://news.ycombinator.com/item?id=50954339",
+      "author": "bpierre",
+      "points": 20,
+      "comments": 4,
+      "created_at": "2026-12-18T17:16:57+00:00",
+      "text_excerpt": "",
       "matched_queries": [
-        "browser"
+        "TypeScript"
       ],
-      "summary": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this run",
+      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
       "technologies": [],
-      "summary_method": "source_text_fallback"
+      "summary_method": "local_ollama"
     },
     {
-      "id": "50916764",
-      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
-      "url": "https://television.wiki/",
-      "hn_url": "https://news.ycombinator.com/item?id=50916764",
-      "author": "albtaiuti",
-      "points": 15,
-      "comments": 13,
-      "created_at": "2026-12-16T08:57:42+00:00",
-      "text_excerpt": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it. We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button? So w",
+      "id": "50953543",
+      "title": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+      "url": "https://frostline.sh",
+      "hn_url": "https://news.ycombinator.com/item?id=50953543",
+      "author": "CaffeineDuck",
+      "points": 6,
+      "comments": 1,
+      "created_at": "2026-12-18T16:30:28+00:00",
+      "text_excerpt": "Hi HN, I’m Samrid from CrowdVolt. We fully embrace agentic development, which primarily gets done through headless agents running on linux boxes essentially non-stop. The issue we found is they could write changes to our RN/expo app, but without a Mac in the loop there was no way for the agent to validate changes. We gave our agents access to cloud Mac runners but this quickly became infeasible du",
       "matched_queries": [
-        "React"
+        "web development"
       ],
-      "summary": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it. We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button? So w",
-      "technologies": [],
-      "summary_method": "source_text_fallback"
+      "summary": "Описание проекта Frostline для запуска iOS-симулятора на ARM64 Linux, но текст обрезан и подробности нужно открыть по ссылке.",
+      "technologies": [
+        "iOS Simulator",
+        "ARM64 Linux"
+      ],
+      "summary_method": "local_ollama"
     }
   ]
 }

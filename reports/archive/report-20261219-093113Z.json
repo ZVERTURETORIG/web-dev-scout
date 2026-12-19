@@ -1,0 +1,46 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-19T09:31:13.960148+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "50954339",
+      "title": "Formally Verified TypeScript",
+      "url": "https://www.tla-ts.com/blog",
+      "hn_url": "https://news.ycombinator.com/item?id=50954339",
+      "author": "bpierre",
+      "points": 20,
+      "comments": 4,
+      "created_at": "2026-12-18T17:16:57+00:00",
+      "text_excerpt": "",
+      "matched_queries": [
+        "TypeScript"
+      ],
+      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
+      "technologies": [],
+      "summary_method": "local_ollama"
+    },
+    {
+      "id": "50953543",
+      "title": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+      "url": "https://frostline.sh",
+      "hn_url": "https://news.ycombinator.com/item?id=50953543",
+      "author": "CaffeineDuck",
+      "points": 6,
+      "comments": 1,
+      "created_at": "2026-12-18T16:30:28+00:00",
+      "text_excerpt": "Hi HN, I’m Samrid from CrowdVolt. We fully embrace agentic development, which primarily gets done through headless agents running on linux boxes essentially non-stop. The issue we found is they could write changes to our RN/expo app, but without a Mac in the loop there was no way for the agent to validate changes. We gave our agents access to cloud Mac runners but this quickly became infeasible du",
+      "matched_queries": [
+        "web development"
+      ],
+      "summary": "Описание проекта Frostline для запуска iOS-симулятора на ARM64 Linux, но текст обрезан и подробности нужно открыть по ссылке.",
+      "technologies": [
+        "iOS Simulator",
+        "ARM64 Linux"
+      ],
+      "summary_method": "local_ollama"
+    }
+  ]
+}
