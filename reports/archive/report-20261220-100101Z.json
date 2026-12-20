@@ -1,0 +1,43 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-20T10:01:01.817039+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "hn_url": "https://news.ycombinator.com/item?id=50974454",
+      "author": "colinmcd",
+      "points": 104,
+      "comments": 13,
+      "created_at": "2026-12-20T07:48:49+00:00",
+      "text_excerpt": "",
+      "matched_queries": [
+        "TypeScript"
+      ],
+      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
+      "technologies": [],
+      "summary_method": "local_ollama"
+    },
+    {
+      "id": "50970905",
+      "title": "Chinese tokamak fusion reactor sustains steady-state fusion plasma for 5.5 hours",
+      "url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+      "hn_url": "https://news.ycombinator.com/item?id=50970905",
+      "author": "ck2",
+      "points": 11,
+      "comments": 2,
+      "created_at": "2026-12-19T22:26:27+00:00",
+      "text_excerpt": "",
+      "matched_queries": [
+        "React"
+      ],
+      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
+      "technologies": [],
+      "summary_method": "local_ollama"
+    }
+  ]
+}
