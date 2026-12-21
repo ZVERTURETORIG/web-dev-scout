@@ -1,0 +1,45 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-21T12:56:17.138541+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "50980549",
+      "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "hn_url": "https://news.ycombinator.com/item?id=50980549",
+      "author": "georgemarsden",
+      "points": 27,
+      "comments": 1,
+      "created_at": "2026-12-20T19:22:00+00:00",
+      "text_excerpt": "",
+      "matched_queries": [
+        "JavaScript"
+      ],
+      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
+      "technologies": [],
+      "summary_method": "local_ollama"
+    },
+    {
+      "id": "50984099",
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "hn_url": "https://news.ycombinator.com/item?id=50984099",
+      "author": "vivalareda",
+      "points": 12,
+      "comments": 10,
+      "created_at": "2026-12-21T01:39:26+00:00",
+      "text_excerpt": "I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval algorithm. ",
+      "matched_queries": [
+        "web development"
+      ],
+      "summary": "Автор делится опытом создания продукта для централизации знаний в компании, использующего систему сущностей и глубокий алгоритм извлечения информации.",
+      "technologies": [
+        "система сущностей"
+      ],
+      "summary_method": "local_ollama"
+    }
+  ]
+}
