@@ -1,0 +1,43 @@
+{
+  "project": "Web Dev Scout",
+  "generated_at_utc": "2026-12-27T11:23:51.977438+00:00",
+  "source": "Hacker News Search API",
+  "lookback_hours": 24,
+  "count": 2,
+  "stories": [
+    {
+      "id": "51072218",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser",
+      "url": "https://www.opensurgery.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51072218",
+      "author": "samaralihussain",
+      "points": 16,
+      "comments": 4,
+      "created_at": "2026-12-27T09:53:54+00:00",
+      "text_excerpt": "Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is ",
+      "matched_queries": [
+        "browser"
+      ],
+      "summary": "Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is ",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
+    },
+    {
+      "id": "51072284",
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "url": "https://news.ycombinator.com/item?id=51072284",
+      "hn_url": "https://news.ycombinator.com/item?id=51072284",
+      "author": "rhet0rica",
+      "points": 4,
+      "comments": 5,
+      "created_at": "2026-12-27T10:05:26+00:00",
+      "text_excerpt": "There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and habits. But nearly everyone I know uses Anthropic models, myself included. Anecdotally, it seems to me that when a specific agent is mentioned here, it's almost always Claude. I kno",
+      "matched_queries": [
+        "CSS"
+      ],
+      "summary": "There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often than you can get used to their quirks and habits. But nearly everyone I know uses Anthropic models, myself included. Anecdotally, it seems to me that when a specific agent is mentioned here, it's almost always Claude. I kno",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
+    }
+  ]
+}
