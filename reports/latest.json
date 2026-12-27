@@ -1,48 +1,43 @@
 {
   "project": "Web Dev Scout",
-  "generated_at_utc": "2026-12-26T08:35:19.404184+00:00",
+  "generated_at_utc": "2026-12-27T10:23:49.385171+00:00",
   "source": "Hacker News Search API",
   "lookback_hours": 24,
   "count": 2,
   "stories": [
     {
-      "id": "51056331",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "hn_url": "https://news.ycombinator.com/item?id=51056331",
-      "author": "drozd",
-      "points": 42,
-      "comments": 3,
-      "created_at": "2026-12-26T01:53:14+00:00",
-      "text_excerpt": "",
+      "id": "51067049",
+      "title": "Ask HN: How are you managing your anxiety around cyber incidents",
+      "url": "https://news.ycombinator.com/item?id=51067049",
+      "hn_url": "https://news.ycombinator.com/item?id=51067049",
+      "author": "alphapug68",
+      "points": 2,
+      "comments": 2,
+      "created_at": "2026-12-26T21:41:36+00:00",
+      "text_excerpt": "Hey all, Is there anyone else out there feeling some anxiety over this holiday period around protecting your app and around all the cyber incidents making the news? I am currently a lead dev for a pretty small scale app but have been really anxious over the past few weeks around everything that is going on. I am currently supposed to be not working until the beginning of next year but all I can th",
       "matched_queries": [
-        "browser"
-      ],
-      "summary": "Краткого резюме нет — открой ссылку, чтобы узнать подробности.",
-      "technologies": [],
-      "summary_method": "local_ollama"
-    },
-    {
-      "id": "51054102",
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "hn_url": "https://news.ycombinator.com/item?id=51054102",
-      "author": "tosh",
-      "points": 8,
-      "comments": 1,
-      "created_at": "2026-12-25T21:23:34+00:00",
-      "text_excerpt": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the current state of local models for the iPhone is. While we had many big model releases in the last weeks and months it unfortun",
-      "matched_queries": [
-        "JavaScript",
         "React"
       ],
-      "summary": "На устройстве хранится 1 млн статей Википедии и работает локальная AI-модель (Apple Foundation Model или Gemma 4). Агент может искать статьи офлайн. Работает без регистрации, отслеживания и покупок в приложении.",
-      "technologies": [
-        "Википедия",
-        "Apple Foundation Model",
-        "Gemma 4"
+      "summary": "Hey all, Is there anyone else out there feeling some anxiety over this holiday period around protecting your app and around all the cyber incidents making the news? I am currently a lead dev for a pretty small scale app but have been really anxious over the past few weeks around everything that is going on. I am currently supposed to be not working until the beginning of next year but all I can th",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
+    },
+    {
+      "id": "51061491",
+      "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+      "url": "https://news.ycombinator.com/item?id=51061491",
+      "hn_url": "https://news.ycombinator.com/item?id=51061491",
+      "author": "bitilia",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-26T14:36:22+00:00",
+      "text_excerpt": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm. Open-source under Apache-2.0 at https://github.com/bitilia/es3d with documentation at https://es3",
+      "matched_queries": [
+        "JavaScript"
       ],
-      "summary_method": "local_ollama"
+      "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm. Open-source under Apache-2.0 at https://github.com/bitilia/es3d with documentation at https://es3",
+      "technologies": [],
+      "summary_method": "source_text_fallback"
     }
   ]
 }
